@@ -1,19 +1,8 @@
 "use client";
 
 import { Image } from "@heroui/react";
-import { Input } from "@heroui/react";
 
 import { title, subtitle } from "@/components/primitives";
-
-export function Basic() {
-  return (
-    <Input
-      aria-label="Your Thoughts"
-      className="w-64"
-      placeholder="Your Thoughts"
-    />
-  );
-}
 
 export default function FinalsPage() {
   return (
